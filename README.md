@@ -25,8 +25,8 @@ Or git:
 
 | ['runtimepath'](https://vimhelp.org/options.txt.html#%27runtimepath%27) Manager | Command                                                                                                         |
 | ------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
-| [Vim packages](https://vimhelp.org/repeat.txt.html#packages)                    | `git clone https://github.com/kevinoid/vim-package-template.git ~/.vim/pack/plugins/start/vim-package-template` |
-| [pathogen.vim](https://github.com/tpope/vim-pathogen)                           | `git clone https://github.com/kevinoid/vim-package-template.git ~/.vim/bundle/vim-package-template`             |
+| [Vim packages](https://vimhelp.org/repeat.txt.html#packages)                    | `git clone https://github.com/kevinoid/vim-project-template.git ~/.vim/pack/plugins/start/vim-project-template` |
+| [pathogen.vim](https://github.com/tpope/vim-pathogen)                           | `git clone https://github.com/kevinoid/vim-project-template.git ~/.vim/bundle/vim-project-template`             |
 
 
 ## Contributing
